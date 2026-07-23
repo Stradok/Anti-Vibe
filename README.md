@@ -1,0 +1,1 @@
+This repo will be written with 0% help from an AI. However I can use other guiding methods like stack overflow ,github repo's etc etc
